@@ -4375,6 +4375,140 @@ html,body{font-family:Cairo,Tahoma,Arial,sans-serif!important}
 }
 </style>
 
+<style id="v20-navy-navigation-finish">
+/* V20.20 — unified workspace navigation finish. CSS only; preserve existing navigation handlers and destinations. */
+@media screen {
+  .v1916-desktop-nav {
+    flex:1 1 auto!important;min-width:0!important;gap:4px!important;
+    padding:5px!important;border:1px solid rgba(202,214,229,.17)!important;
+    border-radius:17px!important;
+    background:linear-gradient(145deg,rgba(7,16,29,.62),rgba(24,40,61,.52))!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.055),0 10px 26px rgba(0,0,0,.2)!important;
+    backdrop-filter:blur(16px) saturate(125%)!important;
+  }
+  .v1916-desktop-nav .workspace-btn {
+    flex:1 1 auto!important;min-width:0!important;min-height:44px!important;
+    padding:8px 10px!important;border:1px solid transparent!important;
+    border-radius:12px!important;background:transparent!important;
+    color:#c7d1df!important;font-size:12px!important;font-weight:800!important;
+    letter-spacing:0!important;white-space:nowrap!important;outline:none!important;
+    box-shadow:none!important;
+  }
+  .v1916-desktop-nav .workspace-btn:not(.active):hover {
+    color:#f3f6fa!important;background:rgba(205,218,234,.09)!important;
+    border-color:rgba(205,218,234,.16)!important;
+  }
+  .v1916-desktop-nav .workspace-btn.active {
+    color:#132238!important;
+    background:linear-gradient(145deg,#f3f5f7 0%,#c1cbd7 100%)!important;
+    border-color:rgba(246,249,252,.82)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.96),0 5px 14px rgba(0,0,0,.22)!important;
+    outline:none!important;
+  }
+  .v1916-desktop-nav .workspace-btn.intelligence-link:not(.active) {
+    color:#d7e0eb!important;background:rgba(198,211,228,.055)!important;
+    border-color:rgba(202,214,229,.12)!important;
+  }
+  .v1916-desktop-nav .workspace-btn.intelligence-link:not(.active):hover {
+    background:rgba(198,211,228,.12)!important;border-color:rgba(202,214,229,.24)!important;
+  }
+  #workspaceSubnav button {
+    min-height:38px!important;padding:8px 14px!important;border-radius:11px!important;
+    border:1px solid rgba(202,214,229,.17)!important;
+    background:rgba(202,214,229,.055)!important;color:#c8d3e0!important;
+    font-size:11px!important;font-weight:750!important;
+    transition:background .18s ease,border-color .18s ease,color .18s ease!important;
+  }
+  #workspaceSubnav button:not(.active):hover {
+    color:#f0f4f8!important;background:rgba(202,214,229,.11)!important;
+    border-color:rgba(202,214,229,.28)!important;
+  }
+  #workspaceSubnav button.active {
+    color:#132238!important;
+    background:linear-gradient(135deg,#eef2f6,#bdc8d5)!important;
+    border:1px solid #dfe6ee!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 4px 12px rgba(0,0,0,.2)!important;
+  }
+  .v20-lux-nav {align-items:stretch!important;overflow:hidden!important;}
+  .v20-lux-nav .workspace-btn {
+    position:relative!important;isolation:isolate!important;overflow:hidden!important;
+    touch-action:manipulation!important;line-height:1.2!important;
+  }
+  .v20-lux-nav .workspace-btn:not(.active) {
+    color:#c2cedc!important;border:1px solid transparent!important;
+  }
+  .v20-lux-nav .workspace-btn:not(.active):active {
+    background:rgba(202,214,229,.10)!important;
+  }
+  .v20-lux-nav .workspace-btn svg {
+    fill:none!important;opacity:.88!important;
+  }
+  .v20-lux-nav .workspace-btn.active {
+    border:1px solid rgba(248,250,252,.48)!important;padding-bottom:8px!important;
+  }
+  .v20-lux-nav .workspace-btn.active::after {
+    content:"";position:absolute;left:50%;bottom:3px;width:15px;height:2px;
+    border-radius:999px;transform:translateX(-50%);
+    background:linear-gradient(90deg,#9eacbd,#f5f7fa,#9eacbd);
+    box-shadow:0 0 8px rgba(220,230,242,.42);pointer-events:none;
+  }
+  .v20-lux-nav .workspace-btn.active svg {
+    opacity:1!important;filter:drop-shadow(0 1px 3px rgba(20,34,56,.22));
+  }
+  .workspace-btn:focus-visible,#workspaceSubnav button:focus-visible {
+    outline:2px solid #e6edf5!important;outline-offset:3px!important;
+  }
+}
+@media screen and (min-width:1280px) {
+  .v1916-desktop-nav {flex-wrap:nowrap!important;justify-content:center!important;}
+  .v1916-desktop-nav .workspace-btn {padding-inline:9px!important;}
+  #workspaceSubnav {
+    background:linear-gradient(145deg,rgba(15,29,47,.82),rgba(10,20,34,.76))!important;
+    border:1px solid rgba(202,214,229,.14)!important;border-radius:15px!important;
+    box-shadow:0 8px 24px rgba(0,0,0,.16)!important;
+    backdrop-filter:blur(14px)!important;
+  }
+}
+@media screen and (min-width:1280px) and (max-width:1450px) {
+  .v1916-desktop-nav .workspace-btn {padding-inline:6px!important;font-size:11px!important;}
+}
+@media screen and (max-width:1279px) {
+  #workspaceSubnav {
+    scrollbar-width:none!important;overscroll-behavior-x:contain!important;
+    scroll-snap-type:x proximity!important;
+  }
+  #workspaceSubnav::-webkit-scrollbar {display:none!important;}
+  #workspaceSubnav button {flex:0 0 auto!important;scroll-snap-align:center!important;}
+}
+@media screen and (max-width:767px) {
+  .v20-lux-nav {
+    left:max(6px,env(safe-area-inset-left))!important;
+    right:max(6px,env(safe-area-inset-right))!important;
+    min-height:65px!important;gap:3px!important;padding:7px 5px!important;
+    border-radius:19px!important;
+  }
+  .v20-lux-nav .workspace-btn {
+    min-height:49px!important;padding:5px 1px 8px!important;
+    gap:3px!important;font-size:clamp(7.2px,2.1vw,8.4px)!important;
+  }
+  .v20-lux-nav .workspace-btn svg {width:18px!important;height:18px!important;}
+  .v20-lux-nav .workspace-btn span {
+    display:block!important;max-width:100%!important;overflow:hidden!important;
+    text-overflow:clip!important;line-height:1.2!important;
+  }
+}
+@media screen and (max-width:360px) {
+  .v20-lux-nav {gap:1px!important;padding:6px 3px!important;}
+  .v20-lux-nav .workspace-btn {min-height:47px!important;font-size:6.8px!important;}
+  .v20-lux-nav .workspace-btn svg {width:16px!important;height:16px!important;}
+}
+@media (prefers-reduced-motion:reduce) {
+  .v1916-desktop-nav *,#workspaceSubnav *, .v20-lux-nav * {
+    transition:none!important;animation:none!important;scroll-behavior:auto!important;
+  }
+}
+</style>
+
 </head>
 <!-- V19.30: smart operating supplies inventory; preserve original layout and schemaVersion 18 -->
 <!-- V19.37: compact A4 landscape inventory print with fixed image thumbnails -->
