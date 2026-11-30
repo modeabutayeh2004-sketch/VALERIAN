@@ -4509,6 +4509,167 @@ html,body{font-family:Cairo,Tahoma,Arial,sans-serif!important}
 }
 </style>
 
+
+<style id="v20-orders-workspace-refinement">
+/* V20.21 — Orders and reservations workspace refinement. CSS only; preserve order state, filters, actions and records. */
+@media screen {
+  #tab-orders {align-content:start!important;}
+  #tab-orders > div:first-child {
+    position:relative!important;isolation:isolate!important;overflow:hidden!important;
+    padding:clamp(16px,2vw,23px)!important;gap:14px!important;
+    background:linear-gradient(135deg,rgba(27,46,69,.97),rgba(10,19,32,.99))!important;
+    border:1px solid rgba(199,213,231,.22)!important;border-radius:20px!important;
+    box-shadow:0 14px 34px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.045)!important;
+  }
+  #tab-orders > div:first-child::before {
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background:radial-gradient(ellipse at 88% 0%,rgba(191,207,226,.12),transparent 48%);
+  }
+  #tab-orders > div:first-child h2 {color:#f0f4f8!important;letter-spacing:.01em;}
+  #tab-orders > div:first-child p {color:#b8c6d6!important;line-height:1.8!important;}
+  #tab-orders > div:first-child > button {
+    position:relative!important;z-index:1;min-height:44px!important;padding:10px 17px!important;
+    border:1px solid rgba(248,250,252,.76)!important;border-radius:12px!important;
+    background:linear-gradient(140deg,#f1f4f7 0%,#c3ceda 55%,#aebdcd 100%)!important;
+    color:#14243a!important;font-weight:850!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 7px 17px rgba(0,0,0,.22)!important;
+    transition:transform .18s ease,filter .18s ease,box-shadow .18s ease!important;
+  }
+  #tab-orders > div:first-child > button:hover {
+    transform:translateY(-1px);filter:brightness(1.035);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.98),0 10px 20px rgba(0,0,0,.25)!important;
+  }
+  #tab-orders > div:nth-child(2) {
+    display:inline-flex!important;align-items:center!important;flex-wrap:wrap!important;
+    width:max-content!important;max-width:100%!important;gap:5px!important;
+    padding:5px!important;border:1px solid rgba(198,212,229,.17)!important;
+    border-radius:16px!important;
+    background:linear-gradient(145deg,rgba(17,31,49,.88),rgba(10,20,34,.82))!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.045),0 8px 20px rgba(0,0,0,.15)!important;
+    backdrop-filter:blur(13px) saturate(120%)!important;
+  }
+  #tab-orders #ordersReservedTab,#tab-orders #ordersSoldTab {
+    min-height:42px!important;padding:9px 16px!important;border:1px solid transparent!important;
+    border-radius:11px!important;font-size:12px!important;font-weight:850!important;
+    white-space:nowrap!important;box-shadow:none!important;
+    transition:background .18s ease,border-color .18s ease,color .18s ease,transform .18s ease!important;
+  }
+  #tab-orders #ordersReservedTab.bg-amber-100 {
+    color:#f0d6b1!important;
+    background:linear-gradient(140deg,rgba(193,151,94,.19),rgba(193,151,94,.09))!important;
+    border-color:rgba(211,172,116,.36)!important;
+    box-shadow:inset 0 1px 0 rgba(255,235,204,.07)!important;
+  }
+  #tab-orders #ordersSoldTab.bg-emerald-100 {
+    color:#c1e7d6!important;
+    background:linear-gradient(140deg,rgba(72,151,117,.19),rgba(72,151,117,.08))!important;
+    border-color:rgba(116,194,158,.34)!important;
+    box-shadow:inset 0 1px 0 rgba(222,255,238,.06)!important;
+  }
+  #tab-orders #ordersReservedTab.bg-slate-100,#tab-orders #ordersSoldTab.bg-slate-100 {
+    color:#c2cedc!important;background:transparent!important;border-color:transparent!important;
+  }
+  #tab-orders #ordersReservedTab.bg-slate-100:hover,#tab-orders #ordersSoldTab.bg-slate-100:hover {
+    color:#f0f4f8!important;background:rgba(197,211,229,.09)!important;
+    border-color:rgba(197,211,229,.15)!important;
+  }
+  #tab-orders #reservedOrdersPage,#tab-orders #soldOrdersPage {
+    overflow:hidden!important;border:1px solid rgba(198,212,229,.2)!important;
+    border-radius:19px!important;
+    background:linear-gradient(155deg,rgba(25,43,65,.98),rgba(11,22,37,.99))!important;
+    box-shadow:0 13px 30px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.035)!important;
+  }
+  #tab-orders #reservedOrdersPage > div:first-child {
+    padding:14px 18px!important;
+    background:linear-gradient(90deg,rgba(180,133,76,.19),rgba(180,133,76,.055))!important;
+    border-color:rgba(201,162,108,.2)!important;
+  }
+  #tab-orders #soldOrdersPage > div:first-child {
+    padding:14px 18px!important;
+    background:linear-gradient(90deg,rgba(67,145,111,.18),rgba(67,145,111,.05))!important;
+    border-color:rgba(112,184,150,.19)!important;
+  }
+  #tab-orders #reservedOrdersPage h3 {color:#efd6b4!important;font-size:13px!important;}
+  #tab-orders #soldOrdersPage h3 {color:#c2e6d5!important;font-size:13px!important;}
+  #tab-orders #reservedOrdersPage .overflow-x-auto,#tab-orders #soldOrdersPage .overflow-x-auto {
+    overscroll-behavior-x:contain!important;-webkit-overflow-scrolling:touch!important;
+    scrollbar-color:rgba(177,194,214,.38) rgba(7,16,28,.2)!important;
+  }
+  #tab-orders #reservedOrdersPage table,#tab-orders #soldOrdersPage table {
+    border-collapse:separate!important;border-spacing:0!important;
+  }
+  #tab-orders #reservedOrdersPage thead th,#tab-orders #soldOrdersPage thead th {
+    padding:12px 13px!important;background:rgba(195,210,229,.095)!important;
+    color:#e4ebf3!important;border-bottom:1px solid rgba(198,212,229,.16)!important;
+    font-size:11px!important;font-weight:850!important;white-space:nowrap!important;
+  }
+  #tab-orders #reservedOrdersPage tbody td,#tab-orders #soldOrdersPage tbody td {
+    padding:12px 13px!important;color:#d0dbe7!important;
+    border-color:rgba(192,207,225,.105)!important;vertical-align:middle!important;
+  }
+  #tab-orders #reservedOrdersPage tbody tr,#tab-orders #soldOrdersPage tbody tr {
+    background:transparent!important;transition:background .16s ease!important;
+  }
+  #tab-orders #reservedOrdersPage tbody tr:hover,#tab-orders #soldOrdersPage tbody tr:hover {
+    background:rgba(195,210,229,.065)!important;
+  }
+  #tab-orders #reservedOrdersPage tbody td:first-child,#tab-orders #soldOrdersPage tbody td:first-child {
+    color:#edf2f7!important;font-weight:850!important;font-variant-numeric:tabular-nums;
+  }
+  #tab-orders #reservedOrdersPage tbody td:nth-child(4),#tab-orders #soldOrdersPage tbody td:nth-child(4) {
+    color:#edf2f7!important;font-weight:800!important;font-variant-numeric:tabular-nums;
+  }
+  #tab-orders #reservedOrdersPage tbody td:nth-child(5),#tab-orders #soldOrdersPage tbody td:nth-child(5) {color:#a9dfc5!important;}
+  #tab-orders #reservedOrdersPage tbody td:nth-child(6),#tab-orders #soldOrdersPage tbody td:nth-child(6) {color:#efb9c0!important;}
+  #tab-orders #reservedOrdersPage tbody td:last-child,#tab-orders #soldOrdersPage tbody td:last-child {
+    display:flex!important;align-items:center!important;gap:6px!important;white-space:nowrap!important;
+  }
+  #tab-orders #reservedOrdersPage tbody td:last-child button,#tab-orders #soldOrdersPage tbody td:last-child button {
+    min-height:33px!important;padding:7px 10px!important;border-radius:9px!important;
+    font-size:10px!important;font-weight:850!important;white-space:nowrap!important;
+  }
+  #tab-orders #reservedOrdersPage tbody td:last-child button:first-child,#tab-orders #soldOrdersPage tbody td:last-child button:first-child {
+    color:#17283e!important;background:linear-gradient(140deg,#edf1f5,#bdc9d6)!important;
+    border:1px solid rgba(245,248,251,.78)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.9)!important;
+  }
+  #tab-orders #reservedOrdersPage tbody td:last-child button:last-child,#tab-orders #soldOrdersPage tbody td:last-child button:last-child {
+    color:#d6e0eb!important;background:rgba(193,208,226,.09)!important;
+    border:1px solid rgba(193,208,226,.2)!important;
+  }
+  #tab-orders #reservedOrdersPage tbody td[colspan],#tab-orders #soldOrdersPage tbody td[colspan] {
+    padding:28px 14px!important;color:#9eafc2!important;
+  }
+}
+@media screen and (min-width:1280px) {
+  #tab-orders > div:first-child {padding:22px 25px!important;}
+  #tab-orders #reservedOrdersPage,#tab-orders #soldOrdersPage {border-radius:21px!important;}
+}
+@media screen and (max-width:767px) {
+  #tab-orders {gap:14px!important;}
+  #tab-orders > div:first-child {flex-direction:column!important;align-items:stretch!important;padding:15px!important;}
+  #tab-orders > div:first-child > button {width:100%!important;justify-content:center!important;}
+  #tab-orders > div:nth-child(2) {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;width:100%!important;}
+  #tab-orders #ordersReservedTab,#tab-orders #ordersSoldTab {width:100%!important;padding-inline:8px!important;font-size:11px!important;}
+  #tab-orders #reservedOrdersPage > div:first-child,#tab-orders #soldOrdersPage > div:first-child {padding:12px 14px!important;}
+  #tab-orders #reservedOrdersPage thead th,#tab-orders #soldOrdersPage thead th {padding:11px 10px!important;}
+  #tab-orders #reservedOrdersPage tbody td,#tab-orders #soldOrdersPage tbody td {padding:10px!important;}
+}
+@media (prefers-reduced-motion:reduce) {
+  #tab-orders * {transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+@media print {
+  #tab-orders > div:first-child,#tab-orders #reservedOrdersPage,#tab-orders #soldOrdersPage {
+    background:#fff!important;color:#111!important;border:1px solid #ddd!important;box-shadow:none!important;
+  }
+  #tab-orders > div:first-child h2,#tab-orders > div:first-child p,
+  #tab-orders #reservedOrdersPage h3,#tab-orders #soldOrdersPage h3,
+  #tab-orders #reservedOrdersPage tbody td,#tab-orders #soldOrdersPage tbody td {
+    color:#111!important;
+  }
+}
+</style>
+
 </head>
 <!-- V19.30: smart operating supplies inventory; preserve original layout and schemaVersion 18 -->
 <!-- V19.37: compact A4 landscape inventory print with fixed image thumbnails -->
