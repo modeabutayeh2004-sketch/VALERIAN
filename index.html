@@ -4670,6 +4670,83 @@ html,body{font-family:Cairo,Tahoma,Arial,sans-serif!important}
 }
 </style>
 
+
+<style id="v20-catalog-product-refinement">
+/* V20.22 — product catalog presentation only. Product data, prices, stock and actions remain untouched. */
+@media screen {
+  #tab-catalog {direction:rtl;color:#e8eef5;}
+  #tab-catalog > div:first-child {
+    position:relative!important;overflow:hidden!important;
+    background:radial-gradient(ellipse at 4% 0%,rgba(195,211,230,.14),transparent 40%),linear-gradient(135deg,rgba(29,47,70,.97),rgba(10,19,32,.99))!important;
+    border:1px solid rgba(199,213,231,.22)!important;border-radius:20px!important;
+    box-shadow:0 14px 34px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.045)!important;
+    padding:clamp(15px,2vw,22px)!important;
+  }
+  #tab-catalog > div:first-child h2{color:#f1f4f8!important;line-height:1.75!important;}
+  #tab-catalog > div:first-child p{color:#afbed0!important;line-height:1.8!important;}
+  #tab-catalog > div:first-child button{
+    min-height:44px!important;padding-inline:17px!important;border:1px solid rgba(244,247,251,.72)!important;
+    border-radius:12px!important;background:linear-gradient(135deg,#e8edf4,#b9c7d6)!important;
+    color:#142238!important;box-shadow:0 7px 18px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.65)!important;font-weight:800!important;
+  }
+  #tab-catalog > div:first-child button:hover{filter:brightness(1.045);box-shadow:0 9px 22px rgba(0,0,0,.25)!important;}
+  #tab-catalog #catalogGrid{align-items:stretch!important;gap:clamp(12px,1.35vw,18px)!important;}
+  #tab-catalog #catalogGrid > div{
+    min-width:0!important;min-height:174px!important;padding:15px!important;gap:14px!important;color:#e8eef5!important;
+    background:radial-gradient(ellipse at 100% 0%,rgba(177,196,219,.11),transparent 42%),linear-gradient(145deg,rgba(28,46,69,.97),rgba(12,24,40,.99))!important;
+    border:1px solid rgba(198,213,231,.2)!important;border-radius:19px!important;
+    box-shadow:0 12px 28px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.04)!important;
+    transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease!important;
+  }
+  #tab-catalog #catalogGrid > div:hover{
+    border-color:rgba(211,224,239,.34)!important;
+    box-shadow:0 16px 34px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.06)!important;
+    transform:translateY(-2px);
+  }
+  #tab-catalog #catalogGrid .pos-product-thumb{
+    flex:0 0 88px!important;width:88px!important;height:88px!important;padding:6px!important;object-fit:contain!important;
+    border:1px solid rgba(204,216,230,.55)!important;border-radius:15px!important;
+    background:linear-gradient(145deg,#f5f7f9,#dce3eb)!important;box-shadow:0 7px 17px rgba(0,0,0,.2)!important;
+  }
+  #tab-catalog #catalogGrid h3{color:#f0f4f8!important;font-size:13px!important;line-height:1.65!important;white-space:normal!important;overflow-wrap:anywhere!important;}
+  #tab-catalog #catalogGrid p{color:#aebdd0!important;line-height:1.65!important;}
+  #tab-catalog #catalogGrid > div > div:first-child > div:last-child > div:first-child > span:first-child{
+    background:rgba(195,211,229,.13)!important;color:#dce5ef!important;border:1px solid rgba(195,211,229,.19)!important;
+  }
+  #tab-catalog #catalogGrid > div > div:first-child > div:last-child > div:first-child > span:last-child{color:#b8c7d8!important;}
+  #tab-catalog #catalogGrid > div > div:last-child{border-color:rgba(195,210,229,.16)!important;padding-top:12px!important;gap:10px!important;}
+  #tab-catalog #catalogGrid > div > div:last-child > span{color:#f0f4f8!important;font-size:15px!important;white-space:nowrap!important;}
+  #tab-catalog #catalogGrid button{min-height:36px!important;padding:6px 10px!important;border-radius:10px!important;font-weight:800!important;text-decoration:none!important;}
+  #tab-catalog #catalogGrid button[onclick^="openProductModalForEdit"]{
+    color:#e4ebf3!important;background:rgba(195,210,229,.1)!important;border:1px solid rgba(195,210,229,.22)!important;
+  }
+  #tab-catalog #catalogGrid button[onclick^="deleteProduct"]{
+    color:#e7c58e!important;background:rgba(180,132,65,.1)!important;border:1px solid rgba(190,145,83,.23)!important;
+  }
+  #tab-catalog #catalogGrid button[onclick^="restoreProduct"]{
+    color:#9ad5b4!important;background:rgba(52,142,94,.12)!important;border:1px solid rgba(91,177,128,.25)!important;
+  }
+  #tab-catalog button:focus-visible{outline:2px solid #dce6f1!important;outline-offset:3px!important;box-shadow:0 0 0 5px rgba(190,207,226,.15)!important;}
+}
+@media screen and (max-width:520px){
+  #tab-catalog > div:first-child{align-items:stretch!important;gap:12px!important;}
+  #tab-catalog > div:first-child button{width:100%!important;justify-content:center!important;}
+  #tab-catalog #catalogGrid > div{min-height:158px!important;padding:12px!important;gap:11px!important;}
+  #tab-catalog #catalogGrid .pos-product-thumb{flex-basis:76px!important;width:76px!important;height:76px!important;padding:4px!important;}
+  #tab-catalog #catalogGrid > div > div:last-child{align-items:center!important;flex-wrap:wrap!important;}
+  #tab-catalog #catalogGrid button{min-height:38px!important;}
+}
+@media (prefers-reduced-motion:reduce){
+  #tab-catalog #catalogGrid > div,#tab-catalog #catalogGrid button,#tab-catalog > div:first-child button{
+    transition:none!important;transform:none!important;animation:none!important;
+  }
+}
+@media print{
+  #tab-catalog > div:first-child,#tab-catalog #catalogGrid > div{color:#111!important;background:#fff!important;border:1px solid #ddd!important;box-shadow:none!important;}
+  #tab-catalog > div:first-child h2,#tab-catalog > div:first-child p,#tab-catalog #catalogGrid h3,#tab-catalog #catalogGrid p,#tab-catalog #catalogGrid > div > div:last-child > span{color:#111!important;}
+}
+</style>
+
 </head>
 <!-- V19.30: smart operating supplies inventory; preserve original layout and schemaVersion 18 -->
 <!-- V19.37: compact A4 landscape inventory print with fixed image thumbnails -->
