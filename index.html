@@ -4933,6 +4933,90 @@ html,body{font-family:Cairo,Tahoma,Arial,sans-serif!important}
 @media (prefers-reduced-motion:reduce){#tab-pos #posCategoryPills *,#tab-pos #posProductTypePills *{transition:none!important}}
 </style>
 
+
+<style id="v20-crm-refinement">
+/* V20.25 — customer workspace presentation only; CRM records, loyalty math and actions remain unchanged. */
+@media screen {
+  #tab-crm { direction:rtl; min-width:0; }
+  #tab-crm > div:first-child {
+    gap:12px!important;
+    padding:clamp(13px,1.8vw,19px)!important;
+    background:linear-gradient(118deg,rgba(29,47,70,.96),rgba(15,29,46,.98))!important;
+    border:1px solid rgba(198,213,231,.2)!important;
+    border-radius:19px!important;
+    box-shadow:0 13px 30px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.035)!important;
+  }
+  #tab-crm > div:first-child h2 {
+    color:#edf2f7!important;font-size:clamp(13px,1.2vw,16px)!important;
+    line-height:1.85!important;max-width:100%!important;
+  }
+  #tab-crm #crmSearchInput {
+    min-height:43px!important;min-width:min(100%,230px)!important;
+    padding:10px 13px!important;border-radius:11px!important;
+    color:#f1f4f8!important;background:rgba(4,13,25,.72)!important;
+    border:1px solid rgba(190,207,226,.24)!important;
+    font-size:12px!important;
+  }
+  #tab-crm #crmSearchInput::placeholder {color:#91a1b4!important;opacity:1!important;}
+  #tab-crm #crmSearchInput:focus {
+    border-color:rgba(218,229,241,.72)!important;
+    box-shadow:0 0 0 3px rgba(195,211,230,.12)!important;outline:0!important;
+  }
+  #tab-crm #loyaltyPrintAllBtn {
+    min-height:43px!important;padding:9px 14px!important;border-radius:11px!important;
+    color:#17263b!important;background:linear-gradient(135deg,#eef2f6,#c1ccd8)!important;
+    border:1px solid rgba(245,248,251,.72)!important;
+    box-shadow:0 6px 15px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.8)!important;
+    font-weight:850!important;line-height:1.5!important;
+  }
+  #tab-crm > div:nth-child(2) {
+    min-width:0!important;overflow-x:auto!important;overflow-y:hidden!important;
+    border:1px solid rgba(198,213,231,.18)!important;border-radius:17px!important;
+    background:linear-gradient(145deg,rgba(25,42,64,.9),rgba(12,24,40,.96))!important;
+    box-shadow:0 12px 28px rgba(0,0,0,.19)!important;
+    scrollbar-width:thin;scrollbar-color:rgba(190,207,226,.35) transparent;
+  }
+  #tab-crm > div:nth-child(2) table {min-width:900px!important;border-collapse:separate!important;border-spacing:0!important;}
+  #tab-crm > div:nth-child(2) thead {background:rgba(195,210,229,.09)!important;}
+  #tab-crm > div:nth-child(2) th {
+    padding:13px 12px!important;color:#dfe7f0!important;
+    border-bottom:1px solid rgba(195,210,229,.18)!important;
+    font-size:10px!important;line-height:1.7!important;white-space:normal!important;
+  }
+  #tab-crm > div:nth-child(2) td {
+    padding:12px!important;color:#d1dbe7!important;
+    border-bottom:1px solid rgba(195,210,229,.1)!important;
+    font-size:11px!important;line-height:1.7!important;vertical-align:middle!important;
+  }
+  #tab-crm #crmTableBody tr {transition:background .16s ease!important;}
+  #tab-crm #crmTableBody tr:hover {background:rgba(195,210,229,.055)!important;}
+  #tab-crm #crmTableBody tr:last-child td {border-bottom:0!important;}
+  #tab-crm #crmTableBody button {
+    min-height:34px!important;padding:6px 10px!important;border-radius:9px!important;
+    border:1px solid rgba(195,210,229,.2)!important;
+  }
+  #tab-crm button:focus-visible,#tab-crm input:focus-visible {
+    outline:2px solid #dce6f1!important;outline-offset:3px!important;
+  }
+}
+@media screen and (max-width:767px) {
+  #tab-crm > div:first-child {align-items:stretch!important;}
+  #tab-crm > div:first-child > div {width:100%!important;min-width:0!important;}
+  #tab-crm #crmSearchInput,#tab-crm #loyaltyPrintAllBtn {width:100%!important;}
+  #tab-crm > div:nth-child(2) table {min-width:820px!important;}
+  #tab-crm > div:nth-child(2) th,#tab-crm > div:nth-child(2) td {padding:11px 10px!important;}
+}
+@media (prefers-reduced-motion:reduce) {
+  #tab-crm #crmTableBody tr,#tab-crm #loyaltyPrintAllBtn {transition:none!important;animation:none!important;}
+}
+@media print {
+  #tab-crm > div:first-child,#tab-crm > div:nth-child(2) {
+    color:#111!important;background:#fff!important;border-color:#ddd!important;box-shadow:none!important;
+  }
+  #tab-crm > div:first-child h2,#tab-crm > div:nth-child(2) th,#tab-crm > div:nth-child(2) td {color:#111!important;}
+}
+</style>
+
 </head>
 <!-- V19.30: smart operating supplies inventory; preserve original layout and schemaVersion 18 -->
 <!-- V19.37: compact A4 landscape inventory print with fixed image thumbnails -->
