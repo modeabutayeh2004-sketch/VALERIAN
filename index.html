@@ -7261,6 +7261,103 @@ WhatsApp | https://wa.me/201xxxxxxxxx" class="w-full px-3 py-2 border rounded-lg
       const win=window.open('','_blank','width=520,height=420');if(!win){showToast('اسمح بفتح النوافذ المنبثقة لطباعة الملصق.','error');return;}
       win.document.write(`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>ملصق باركود VALERIAN</title><style>body{font-family:Cairo,Tahoma,Arial,sans-serif;margin:0;padding:20px;text-align:center;color:#111}h3{font-size:15px;margin:0 0 5px}.name{font-size:12px;margin:0 0 8px}.label{display:inline-flex;flex-direction:column;align-items:center;border:1px solid #ddd;padding:12px 18px;border-radius:8px}svg{max-width:100%;height:auto}@media print{@page{margin:5mm}body{padding:0}.label{border:0}}</style></head><body><div style="max-width:320px;margin:0 auto 10px">${v1946BrandHeader(true)}</div><div class="label"><div class="name">${escapeHTML(productName)}</div>${svg.outerHTML}</div><script>window.onload=()=>setTimeout(()=>window.print(),250)<\/script>
   
+
+<style id="v20-27-inventory-workspace-refinement">
+/* V20.27 — inventory workspace presentation only. No markup, scripts, or business rules changed. */
+@media screen{
+  #tab-inventory .inventory-subnav{
+    display:flex!important;align-items:center!important;gap:9px!important;
+    padding:12px!important;margin:10px 0 18px!important;flex-wrap:nowrap!important;
+    overflow-x:auto!important;overscroll-behavior-x:contain!important;
+    background:linear-gradient(135deg,rgba(25,43,65,.96),rgba(12,24,40,.98))!important;
+    border:1px solid rgba(195,210,229,.19)!important;border-radius:17px!important;
+    box-shadow:0 10px 26px rgba(0,0,0,.18)!important;scrollbar-width:thin!important;
+  }
+  #tab-inventory .inventory-subnav button{
+    flex:0 0 auto!important;min-height:42px!important;padding:9px 16px!important;
+    border-radius:12px!important;background:rgba(201,214,230,.075)!important;
+    border:1px solid rgba(195,210,229,.2)!important;color:#d7e0eb!important;
+    font:800 12px/1.5 Cairo,Tahoma,Arial,sans-serif!important;
+    transition:background .18s ease,border-color .18s ease,transform .18s ease!important;
+  }
+  #tab-inventory .inventory-subnav button.active{
+    background:linear-gradient(135deg,#edf1f6,#bac8d7)!important;
+    border-color:#eef2f7!important;color:#142238!important;
+    box-shadow:0 5px 15px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.8)!important;
+  }
+  #tab-inventory .inventory-pane{
+    min-width:0!important;color:#e8edf4!important;
+  }
+  #tab-inventory .inventory-pane .bg-white,
+  #tab-inventory .inventory-pane .bg-slate-50{
+    background:linear-gradient(145deg,rgba(27,46,69,.94),rgba(13,25,41,.97))!important;
+    border-color:rgba(195,210,229,.17)!important;color:#e8edf4!important;
+    box-shadow:0 10px 26px rgba(0,0,0,.16)!important;
+  }
+  #tab-inventory .inventory-pane h2,
+  #tab-inventory .inventory-pane h3,
+  #tab-inventory .inventory-pane label{color:#e8edf4!important;}
+  #tab-inventory .inventory-pane input,
+  #tab-inventory .inventory-pane select,
+  #tab-inventory .inventory-pane textarea{
+    min-height:41px!important;background:rgba(5,14,26,.68)!important;
+    border:1px solid rgba(195,210,229,.23)!important;border-radius:11px!important;
+    color:#f1f4f8!important;
+  }
+  #tab-inventory .inventory-pane input::placeholder,
+  #tab-inventory .inventory-pane textarea::placeholder{color:#91a2b7!important;}
+  #tab-inventory .inventory-pane input:focus-visible,
+  #tab-inventory .inventory-pane select:focus-visible,
+  #tab-inventory .inventory-pane textarea:focus-visible,
+  #tab-inventory .inventory-pane button:focus-visible{
+    outline:2px solid rgba(211,224,240,.78)!important;outline-offset:2px!important;
+  }
+  #tab-inventory .inventory-pane table{
+    border-collapse:separate!important;border-spacing:0!important;
+    color:#e4ebf3!important;
+  }
+  #tab-inventory .inventory-pane table thead th{
+    position:sticky!important;top:0!important;z-index:2!important;
+    background:rgba(190,205,224,.12)!important;color:#e8eef5!important;
+    border-bottom:1px solid rgba(195,210,229,.2)!important;
+    font-weight:900!important;white-space:nowrap!important;
+  }
+  #tab-inventory .inventory-pane table tbody td{
+    border-bottom:1px solid rgba(195,210,229,.1)!important;
+    color:#d6e0eb!important;vertical-align:middle!important;
+  }
+  #tab-inventory .inventory-pane table tbody tr:hover{
+    background:rgba(190,205,224,.065)!important;
+  }
+  #tab-inventory .inventory-pane .overflow-x-auto{
+    border:1px solid rgba(195,210,229,.16)!important;border-radius:15px!important;
+    scrollbar-width:thin!important;scrollbar-color:rgba(190,205,224,.42) rgba(5,14,26,.25)!important;
+  }
+  #tab-inventory .inventory-pane .text-slate-500,
+  #tab-inventory .inventory-pane .text-slate-600{color:#aab9ca!important;}
+}
+@media screen and (max-width:767px){
+  #tab-inventory .inventory-subnav{padding:9px!important;gap:7px!important;margin:8px 0 14px!important;}
+  #tab-inventory .inventory-subnav button{min-height:40px!important;padding:8px 13px!important;font-size:11px!important;}
+  #tab-inventory .inventory-pane .overflow-x-auto{max-width:100%!important;}
+  #tab-inventory .inventory-pane table{min-width:660px!important;}
+  #tab-inventory .inventory-pane .grid{gap:10px!important;}
+  #tab-inventory .inventory-pane .bg-white,
+  #tab-inventory .inventory-pane .bg-slate-50{border-radius:15px!important;}
+}
+@media (prefers-reduced-motion:reduce){
+  #tab-inventory .inventory-subnav button{transition:none!important;}
+}
+@media print{
+  #tab-inventory .inventory-subnav{background:#fff!important;box-shadow:none!important;border:0!important;}
+  #tab-inventory .inventory-subnav button{display:none!important;}
+  #tab-inventory .inventory-pane .bg-white,
+  #tab-inventory .inventory-pane .bg-slate-50{background:#fff!important;color:#111!important;box-shadow:none!important;}
+  #tab-inventory .inventory-pane table thead th{position:static!important;background:#edf1f5!important;color:#111!important;}
+  #tab-inventory .inventory-pane table tbody td{color:#111!important;}
+}
+</style>
+
 </body></html>`);win.document.close();
     }
 
